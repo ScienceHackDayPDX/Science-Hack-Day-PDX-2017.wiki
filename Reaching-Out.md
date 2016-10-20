@@ -26,6 +26,7 @@ The most difficult part in reaching out was convincing people that they do not n
 - Portland Data User Group
 - Portland R User Group
 
-* Many OHSU people might have felt like the event was irrelevant to them because hack day was held off-campus. Having meet and greet by the lower tram station was helpful in having OHSU participants without making non-OHSU participants travel up the hill.
 
-** This event travels around the world. They might be able to help us spread words or connect with more local groups.
+*Many OHSU people might have felt like the event was irrelevant to them because hack day was held off-campus. Having meet and greet by the lower tram station was helpful in having OHSU participants without making non-OHSU participants travel up the hill.
+
+**This event travels around the world. They might be able to help us spread words or connect with more local groups.
